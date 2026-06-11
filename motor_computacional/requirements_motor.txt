@@ -1,0 +1,41 @@
+numpy>=1.20.1 # Fundamental para casi todo
+scipy>=1.5.0  # A menudo una dependencia de otros paquetes científicos, útil para optimización
+
+# Para manipulación de estructuras y quimiinformática
+pymatgen>=2023.0 # Para generación y manipulación de estructuras cristalinas
+ase>=3.22      # Atomic Simulation Environment, útil para conversión y calculadores
+rdkit-pypi     # Para SMILES, propiedades moleculares, campos de fuerza (UFF, MMFF)
+
+# Para el Algoritmo Genético y Modelos Sustitutos (más adelante)
+# scikit-learn # Para clustering, modelos ML sustitutos, etc.
+# pyswarms     # Si se considera Particle Swarm Optimization
+# deap         # Otra biblioteca popular para algoritmos evolutivos
+
+# Para visualización (si se integra en la GUI de PhysDeck o para scripts de análisis)
+# matplotlib>=3.5
+# plotly>=5.0
+
+# Para utilidades
+# joblib       # Para guardar/cargar modelos ML o datos grandes
+# pandas       # Para manejo de datos tabulares si es necesario
+# ruamel.yaml  # Para leer/escribir archivos YAML de configuración más complejos
+
+# Dependencias para cálculos semiempíricos rápidos (MODO LIGERO)
+# xtb-python   # Interfaz Python para GFN-xTB. LA INSTALACIÓN DEL EJECUTABLE XTB PUEDE REQUERIR CONDA O COMPILACIÓN MANUAL.
+               # Si se usa 'pip install xtb', puede intentar compilar y fallar sin compilador Fortran.
+               # Mejor instalar 'xtb' (el programa) y 'xtb-python' (la api) vía conda-forge.
+
+# NOTAS SOBRE SOFTWARE EXTERNO PESADO (MODO COMPLETO / PC):
+# Estos no se instalan con pip directamente, son programas que deben estar
+# instalados en el sistema y accesibles (ej. en el PATH o con ruta configurada).
+# - Quantum ESPRESSO (pw.x, ph.x, etc.)
+# - ORCA
+# - Psi4
+# - Gaussian (comercial)
+# - VASP (comercial)
+# - HFBTHO (o similar para nuclear)
+# - LAMMPS (para campos de fuerza en cristales si se usa ASE para ello)
+
+# Dependencias que a veces causan problemas con pip en Windows si no se usan ruedas (wheels)
+# o si hay conflictos de compilación, pero que son necesarias para algunos de los anteriores:
+# (Generalmente Conda maneja esto mejor)

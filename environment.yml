@@ -1,0 +1,37 @@
+# ===================================================================
+#          Archivo de Entorno Conda para PhysDeck (Versión 5 - Estable)
+# ===================================================================
+# Esta versión elimina rxn4chemistry para garantizar una instalación
+# robusta y sin errores. El Módulo C usará su predictor interno.
+# ===================================================================
+
+name: physdeck
+
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+  - pip
+  - tk
+  - numpy
+  - scipy
+  - matplotlib
+  - pymatgen
+  - ase
+  - pyxtal
+  - rdkit
+  - pyscf
+  - psi4
+  - pytorch  # Se mantiene para CHGNet
+  - cpuonly  # Opcional, para forzar CPU
+  - psutil
+  - beautifulsoup4 # Dependencia general útil
+
+  - pip:
+    - qmsolve~=2.0.0
+    - chgnet~=0.3.0
+    # mayavi + PyQt5: opcional, solo para visualización volumétrica 3D en presets QMSolve
+    # Para instalar: pip install mayavi PyQt5
